@@ -17,7 +17,7 @@ import notes from '../../assets/home/notes.png';
 import SimpleSlider from '../../components/slider/slider.jsx';
 import SelectNav from '../../components/selectNav/selectNav';
 
-import upcomingPoster from '../../assets/home/51764.jpg';
+import upcomingPoster from '../../assets/home/52788.jpg';
 import upcomingPosterSub from '../../assets/home/parkingmap.png';
 
 import VideoBackgroundComponent from '../../components/backgroundVideo/BackgroundVideo.jsx';
@@ -140,19 +140,14 @@ const Home = () => {
 				<img src={ upcomingPosterSub } class="upcoming-poster upcoming-poster-sub displaynone" />
 
 				
-				<p class="upcoming-title">
-					No tickets necessary
-				</p>
-				<div className="hero-button displaynone">
-					<a
-						className="button"
-						href="https://www.eventbrite.com/e/community-choir-of-the-valleys-12th-annual-patriotic-concert-tickets-1988740117226?aff=oddtdtcreator&keep_tld=true"
-						target="_blank"
-						rel="noopener noreferrer"
-					>
-						GET TICKETS HERE
-					</a>
-				</div>
+				<a
+					className="upcoming-ticket-button"
+					href="https://www.eventbrite.com/e/community-choir-of-the-valley-presents-songs-of-the-season-tickets-2002665307846"
+					target="_blank"
+					rel="noopener noreferrer"
+				>
+					Get Your Free Ticket Here
+				</a>
 				
 				<div class="upcoming-events--list displaynone">
 

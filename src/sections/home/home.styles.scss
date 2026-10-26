@@ -794,10 +794,47 @@
     max-width: 600px;
 }
 
+.upcoming-ticket-button {
+    display: inline-block;
+    margin-top: 1.75rem;
+    margin-bottom: 0.5rem;
+    padding: 0.95rem 2.25rem;
+    background: #8f1d2c;
+    color: #f5e6c8;
+    font-family: 'Cinzel', serif;
+    font-size: 1.05rem;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-align: center;
+    text-decoration: none;
+    border: 1px solid #c9a14a;
+    border-radius: 2px;
+    box-shadow: 0 8px 24px rgba(80, 16, 24, 0.22);
+    transition: background 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+    white-space: nowrap;
+
+    @media (hover: hover) and (pointer: fine) {
+        &:hover {
+            background: #a52637;
+            transform: translateY(-1px);
+            box-shadow: 0 10px 28px rgba(80, 16, 24, 0.28);
+        }
+    }
+}
+
 @media (max-width: 768px) {
     .upcoming-poster {
         max-width: 100%;
         width: 100%;
+    }
+
+    .upcoming-ticket-button {
+        width: calc(100% - 2.5rem);
+        max-width: 360px;
+        white-space: normal;
+        line-height: 1.35;
+        padding: 0.9rem 1.25rem;
+        font-size: 0.95rem;
     }
 }
 
