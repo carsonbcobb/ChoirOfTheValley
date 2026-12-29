@@ -17,7 +17,7 @@ import notes from '../../assets/home/notes.png';
 import SimpleSlider from '../../components/slider/slider.jsx';
 import SelectNav from '../../components/selectNav/selectNav';
 
-import upcomingPoster from '../../assets/home/52788.jpg';
+import upcomingPoster from '../../assets/home/59027.jpg';
 import upcomingPosterSub from '../../assets/home/parkingmap.png';
 
 import VideoBackgroundComponent from '../../components/backgroundVideo/BackgroundVideo.jsx';
@@ -140,13 +140,16 @@ const Home = () => {
 				<img src={ upcomingPosterSub } class="upcoming-poster upcoming-poster-sub displaynone" />
 
 				
+				<p className="upcoming-title">
+					2027 rehearsals begin January 28th. Sign up now!
+				</p>
 				<a
-					className="upcoming-ticket-button"
-					href="https://www.eventbrite.com/e/community-choir-of-the-valley-presents-songs-of-the-season-tickets-2002665307846"
+					className="upcoming-button"
+					href="https://choirofthevalley.choirgenius.com/content/membership-application"
 					target="_blank"
 					rel="noopener noreferrer"
 				>
-					Get Your Free Ticket Here
+					Sign Up
 				</a>
 				
 				<div class="upcoming-events--list displaynone">
